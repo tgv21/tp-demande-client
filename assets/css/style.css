@@ -1,0 +1,29 @@
+:root{
+    --bg-color: oklch(34.786% 0.01043 293.427);
+    --navbar-bgcolor: oklch(54.171% 0.00006 271.152);
+    --navbar-textcolor: rgb(255, 255, 255);
+    --header-textcolor: rgb(255,255,255);
+}
+
+body{
+    background-color: var(--bg-color);
+    margin: 0%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    
+    background-color: var(--navbar-bgcolor);
+    border: 5px solid black;
+    
+    a{
+        color: var(--navbar-textcolor)
+    }
+}
+
+header{
+    color: var(--header-textcolor);
+    text-align: center;
+}

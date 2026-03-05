@@ -1,17 +1,7 @@
-body{
-    margin: 0%;
-}
-
-nav{
-    display: flex;
-    justify-content: space-between;
-    text-align: center;
-
-    border: 5px solid black;
-}
-
-header{
-    text-align: center;
+:root{
+    --article-bgcolor: oklch(42.589% 0.09196 309.927);
+    --article-bordercolor: oklch(44.986% 0.30906 264.964);
+    --section-textcolor: white;
 }
 
 main{
@@ -33,7 +23,8 @@ main{
         flex-direction: column;
         justify-content: space-between;
 
-        border: 2px solid black;
+        background-color: var(--article-bgcolor);
+        border: 2px solid var(--article-bordercolor);
 
         header{
             h2{
@@ -44,6 +35,7 @@ main{
         section{
             p{
                 text-align: justify;
+                color: var(--section-textcolor);
             }
         }
 
