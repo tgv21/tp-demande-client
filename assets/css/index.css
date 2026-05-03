@@ -1,7 +1,30 @@
-:root{
-    --article-bgcolor: oklch(42.589% 0.09196 309.927);
-    --article-bordercolor: oklch(44.986% 0.30906 264.964);
-    --section-textcolor: white;
+@media (prefers-color-scheme: dark){
+    body{
+        --article-bg: oklch(42.589% 0.09196 309.927);
+        --article-border: oklch(44.986% 0.30906 264.964);
+    }
+}
+
+@media (prefers-color-scheme: light){
+    body{
+        --article-bg: oklch(96% 0.02 300);
+        --article-border: oklch(75% 0.08 260);
+    }
+}
+
+body.light{
+    --article-bg: oklch(96% 0.02 300);
+    --article-border: oklch(75% 0.08 260);
+}
+
+body.dark{
+    --article-bg: oklch(42.589% 0.09196 309.927);
+    --article-border: oklch(44.986% 0.30906 264.964);
+}
+
+body{
+    background-color: var(--bg);
+    margin: 0%;
 }
 
 main{
@@ -23,8 +46,8 @@ main{
         flex-direction: column;
         justify-content: space-between;
 
-        background-color: var(--article-bgcolor);
-        border: 2px solid var(--article-bordercolor);
+        background-color: var(--article-bg);
+        border: 2px solid var(--article-border);
 
         header{
             h2{
@@ -35,7 +58,7 @@ main{
         section{
             p{
                 text-align: justify;
-                color: var(--section-textcolor);
+                color: var(--text);
             }
         }
 

@@ -1,0 +1,59 @@
+main{
+    
+    form {
+        width: 100%;
+        max-width: 26rem;
+
+        margin: 5rem auto;
+        padding: 1.5rem;
+
+        background-color: var(--navbar);
+        border: 0.0625rem solid rgba(0, 0, 0, 0.2);
+        border-radius: 0.75rem;
+
+        display: flex;
+        flex-direction: column;
+        gap: 0.875rem;
+
+        box-shadow: 0 0.625rem 1.875rem rgba(0, 0, 0, 0.25);
+    }
+
+    label {
+        color: var(--text);
+        font-size: 1rem;
+    }
+
+    input {
+        box-sizing: border-box;
+        width: 100%;
+
+        padding: 0.625rem 0.75rem;
+
+        background-color: var(--bg);
+        border: 0.0625rem solid rgba(0, 0, 0, 0.2);
+        border-radius: 0.5rem;
+
+        color: var(--text);
+        font-size: 1rem;
+
+        outline: none;
+    }
+
+    .input_error{
+        color: red;
+    }
+
+    button {
+        margin-top: 0.625rem;
+        padding: 0.625rem;
+
+        background-color: #4f7cff;
+        border: none;
+        border-radius: 0.5rem;
+
+        color: white;
+        font-weight: 600;
+
+        cursor: pointer;
+    }
+}

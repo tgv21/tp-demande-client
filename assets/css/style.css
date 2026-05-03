@@ -1,29 +1,56 @@
-:root{
-    --bg-color: oklch(34.786% 0.01043 293.427);
-    --navbar-bgcolor: oklch(54.171% 0.00006 271.152);
-    --navbar-textcolor: rgb(255, 255, 255);
-    --header-textcolor: rgb(255,255,255);
+@media (prefers-color-scheme: dark){
+    body{
+        --bg: rgb(15, 15, 26);
+        --navbar: rgb(18, 18, 37);
+        --text: rgb(237, 237, 237);
+    }
+}
+
+@media (prefers-color-scheme: light){
+    body{
+        --bg: rgb(245, 247, 252);
+        --navbar: rgb(230, 235, 245);
+        --text: rgb(30, 30, 40);
+    }
+}
+
+body.light{
+        --bg: rgb(245, 247, 252);
+        --navbar: rgb(230, 235, 245);
+        --text: rgb(30, 30, 40);
+}
+
+body.dark{
+    --bg: rgb(15, 15, 26);
+    --navbar: rgb(18, 18, 37);
+    --text: rgb(237, 237, 237);
 }
 
 body{
-    background-color: var(--bg-color);
+    background-color: var(--bg);
     margin: 0%;
 }
 
 nav{
     display: flex;
     justify-content: space-between;
-    text-align: center;
+    align-items: center;
     
-    background-color: var(--navbar-bgcolor);
+    background-color: var(--navbar);
     border: 5px solid black;
     
-    a{
-        color: var(--navbar-textcolor)
+    a{  
+        font-size: 1rem;
+        color: var(--text)
+    }
+
+    p{
+        font-size: 1rem;
+        color: var(--text)
     }
 }
 
-header{
-    color: var(--header-textcolor);
+h1{
     text-align: center;
+    color:var(--text);
 }

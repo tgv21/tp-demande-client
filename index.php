@@ -1,79 +1,28 @@
 <?php
-$title = 'index';
 
-require_once 'assets/php/template/nav.php';
+$title = 'GEM-Acceuil';
+$css = '<link rel="stylesheet" href="assets/css/index.css">';
+$lang = substr($_SERVER['HTTP_ACCEPT_LANGUAGE'], 0, 2);
+$js = '<script src="assets/js/index.js" type="module"></script>';
+
+require_once __DIR__ . '/assets/php/template/head.php';
+
+$tournaments = $tournamentRepo->getAllTournaments();
+
 ?>
 
 <header>
-  <h1>C'est le titre de la page mdr</h1>
+    <h1>Tournois</h1>
 </header>
 
 <main>
 
-  <article>
-
-    <header>
-      <h2>Compté Striké, défense globale</h2>
-    </header>
-
-    <section>
-        <p>RUSH B RUSH B PLANT PLANT PLANT</p>
-        <p> LA DATE</p>
-    </section>
-      
-    <img src="/img/cs2.webp" alt="RUSSIA">
-
-  </article>
-
-  <article>
-
-    <header>
-        <h2>La league des rockéts</h2>
-    </header>
-
-    <section>
-        <p>Je suis une rockét</p>
-        <p> LA DATE</p>
-    </section>    
-        
-    <img src="/img/rocket_league.webp" alt="rk">
-
-  </article>
-
-  <article>
-
-    <header>
-      <h2>Compté Striké, défense globale</h2>
-    </header>
-
-    <section>
-        <p>RUSH B RUSH B PLANT PLANT PLANT</p>
-        <p> LA DATE</p>
-    </section>
-      
-    <img src="/img/cs2.webp" alt="RUSSIA">
-
-  </article>
-
-  <article>
-
-    <header>
-        <h2>La league des rockéts</h2>
-    </header>
-
-    <section>
-        <p>Je suis une rockét</p>
-        <p> LA DATE</p>
-    </section>    
-        
-    <img src="/img/rocket_league.webp" alt="rk">
-
-  </article>
-    
+    <?php foreach($tournaments as $tournament):?>
+        <?php require __DIR__ . '/assets/php/template/card.php'; ?>
+    <?php endforeach; ?>
+ 
 </main>
 
-<footer>
+<?php
 
-</footer>
-</body>
-</html>
+require_once 'assets/php/template/footer.php';
